@@ -1,3 +1,3 @@
 * [Sobre o Projeto](https://github.com/AnselmoBorges/projetorescue/wiki/Projeto-Mentoria-em-dados-Rescue-Point)
-* O Desafio
+* [O Desafio](https://github.com/AnselmoBorges/projetorescue/wiki/O-Desafio)
 * Ingestão
