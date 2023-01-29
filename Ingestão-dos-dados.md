@@ -18,3 +18,19 @@ Siga a orientação do próprio site para fazer a instalação mas não tem muit
 
 ## Instalando o Airflow
 Com o Docker instalado, vamos fazer o Download do `astro cli` que vai nos auxiliar na criação de um Airflow básico pra podermos dar sequência ao nosso projeto.
+
+### Instalando o Astro CLI
+O Airflow que vamos usar é suportado por uma empresa chamada Astronomer, ele encapsula o Airflow e usa com as ferramentas deles, tipo essa que vamos instalar o `astro cli`, é bem simples, não precisa se assustar. Segue o link com o processo de instalação para cada Sistema Operacional:
+* Windows - https://docs.astronomer.io/astro/cli/install-cli?tab=windows#install-the-astro-cli
+* MAC/OS - https://docs.astronomer.io/astro/cli/install-cli?tab=mac#install-the-astro-cli
+* Linux - https://docs.astronomer.io/astro/cli/install-cli?tab=linux#install-the-astro-cli
+
+### Subindo o ambiente Airflow no Docker
+Usando o `astro cli` vamos iniciar o projeto e rodar um start, ele se carrega de baixar todas as imagens necessárias, se você nunca fez vai ficar besta com a facilidade.
+
+1. Crie uma pasta pra você usar o seu Airflow, pode dar o nome que quiser, vamos usar o terminal para rodar os comandos no Linux ou MAC/OS e o CMD no Windows.
+```
+## Comandos tanto no Windows como no Linux criando a pasta e entrando nela:
+mkdir pasta
+cd pasta
+```
