@@ -27,6 +27,8 @@ Segue abaixo o link para Download de acordo com seu Sistema Operacional:
    * DEB - https://code.visualstudio.com/docs/?dv=linux64_deb
    * RPM - https://code.visualstudio.com/docs/?dv=linux64_rpm
 
+Com o Visual Studio Code instalado recomendo você usar o recurso `clonar repositório` onde você clona o repositório desse projeto pra sua máquina, já trazendo todos os documentos necessários para esse projeto, os dados e a estrutura de pastas que vamos usar, isso vai facilitar muito o processo. Talvez seja necessário a instalação de alguns plugins como Git, Docker e configurar o interpretador Python que vamos usar. Caso tenha alguma dificuldade em como fazer, aguarde o videozinho que vai dar uma facilitada, (se não tiver aqui ainda me cobre).
+
 ## Instalando o Airflow
 Com o Docker instalado, vamos fazer o Download do `astro cli` que vai nos auxiliar na criação de um Airflow básico pra podermos dar sequência ao nosso projeto.
 
@@ -36,17 +38,21 @@ O Airflow que vamos usar é suportado por uma empresa chamada Astronomer, ele en
 * MAC/OS - https://docs.astronomer.io/astro/cli/install-cli?tab=mac#install-the-astro-cli
 * Linux - https://docs.astronomer.io/astro/cli/install-cli?tab=linux#install-the-astro-cli
 
-
 ### Subindo o ambiente Airflow no Docker
 Usando o `astro cli` vamos iniciar o projeto e rodar um start, ele se carrega de baixar todas as imagens necessárias, se você nunca fez vai ficar besta com a facilidade.
 
-1. Crie uma pasta pra você usar o seu Airflow, pode dar o nome que quiser, vamos usar o terminal para rodar os comandos no Linux ou MAC/OS e o CMD no Windows.
+1. Se você clonou o repositório como o indicado no passo de instalação do Editor de texto, basta entrar nesse path `projetorescue\ingestao\airflow`, já existem os arquivos de quando eu criei aqui, mas rodando denovo ele recria pro seu ambiente, se pedir pra sobrescrever, pode autorizar, faça pelo terminal ou CMD no Windows.
 ```
-## Comandos tanto no Windows como no Linux criando a pasta e entrando nela:
-mkdir pasta
-cd pasta
+cd projetorescue/ingestao/airflow
+airflow dev init
+airflow dev start
 ```
-No meu caso, eu fiz o download desse repositório pra minha maquina, lá já tem toda a estrutura de pastas corretinho, 
+Esses comandos vão baixar todos os arquivos necessários para criar o container do airflow, baixar as imagens e iniciar o serviço. O Airflow vai subir no endereço abaixo e vai pedir um usuário e uma senha onde o usuário é `admin` e a senha é `admin`.
+
+Se deu tudo certo tente acessar por esse endereço na sua maquina: http://localhost:8080/home
+
+Tem que aparecer uma tela assim:
+![Login Airflow](https://github.com/AnselmoBorges/projetorescue/blob/main/imagens/login_airflow.png)
 
 ## Instalando o Python
 Vamos rodar algumas coisinhas em Python, primeiro de tudo, se você já é programador nem vem zuar meus códigos (sou péssimo em programação mas atinjo meus objetivos, rs). Teremos que instalar o Python, no meu caso estou usando a versão 3.11 do Python (a mais recente no momento), para instalar no seu computador segue os links para cada sistema operacional.
