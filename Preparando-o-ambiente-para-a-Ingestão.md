@@ -1,8 +1,9 @@
 # Pontos necessários para essa fase:
 * Instalação do Docker na sua máquina
-* Criação de uma conta na Azure (use o tempo free caso não tenha, é de graça)
-* Criação de um Storage Account na Azure
 * Instalação do Airflow no seu Docker
+* Instalação do Python
+* Criação de uma conta na Azure (use o trial caso não tenha, é de graça)
+* Criação de um Storage Account na Azure
 * Ter um editor de texto instalado na sua maquina, preferencialmente o Visual Studio
 * Seguir certinho os passos desse tutorial ;)
 
