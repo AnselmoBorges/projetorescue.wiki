@@ -17,6 +17,16 @@ Siga a orientação do próprio site para fazer a instalação mas não tem muit
 
 [![O que é o Docker?](https://img.youtube.com/vi/ntbpIfS44Gw/0.jpg)](https://www.youtube.com/watch?v=ntbpIfS44Gw)
 
+## Instalando o Editor de Texto
+Nesse projeto vamos usar o `Visual Studio Code`, se você não conhece só baixa ele e instala, vou deixar o link de download ai fácil, caso já conheça e seja desses, "ai prefiro, o outro", para o bom andamento desse tutorial recomendo que você use esse, pois algumas funcionalidades desse projeto dependem diretamente dele.
+
+Segue abaixo o link para Download de acordo com seu Sistema Operacional:
+* Windows - https://code.visualstudio.com/docs/?dv=win
+* MAC/OS - https://code.visualstudio.com/docs/?dv=osx
+* Linux
+   * DEB - https://code.visualstudio.com/docs/?dv=linux64_deb
+   * RPM - https://code.visualstudio.com/docs/?dv=linux64_rpm
+
 ## Instalando o Airflow
 Com o Docker instalado, vamos fazer o Download do `astro cli` que vai nos auxiliar na criação de um Airflow básico pra podermos dar sequência ao nosso projeto.
 
@@ -26,15 +36,6 @@ O Airflow que vamos usar é suportado por uma empresa chamada Astronomer, ele en
 * MAC/OS - https://docs.astronomer.io/astro/cli/install-cli?tab=mac#install-the-astro-cli
 * Linux - https://docs.astronomer.io/astro/cli/install-cli?tab=linux#install-the-astro-cli
 
-### Instalando o Editor de Texto
-Nesse projeto vamos usar o `Visual Studio Code`, se você não conhece só baixa ele e instala, vou deixar o link de download ai fácil, caso já conheça e seja desses, "ai prefiro, o outro", para o bom andamento desse tutorial recomendo que você use esse, pois algumas funcionalidades desse projeto dependem diretamente dele.
-
-Segue abaixo o link para Download de acordo com seu Sistema Operacional:
-* Windows - https://code.visualstudio.com/docs/?dv=win
-* MAC/OS - https://code.visualstudio.com/docs/?dv=osx
-* Linux
-   * DEB - https://code.visualstudio.com/docs/?dv=linux64_deb
-   * RPM - https://code.visualstudio.com/docs/?dv=linux64_rpm
 
 ### Subindo o ambiente Airflow no Docker
 Usando o `astro cli` vamos iniciar o projeto e rodar um start, ele se carrega de baixar todas as imagens necessárias, se você nunca fez vai ficar besta com a facilidade.
