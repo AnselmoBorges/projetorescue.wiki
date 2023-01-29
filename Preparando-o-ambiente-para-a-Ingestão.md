@@ -1,6 +1,6 @@
 # Pontos necessários para essa fase:
 * [Instalação do Docker na sua máquina](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-docker)
-* Instalação do Airflow no seu Docker
+* [Instalação do Airflow no seu Docker](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-airflow)
 * Instalação do Python
 * Criação de uma conta na Azure (use o trial caso não tenha, é de graça)
 * Criação de um Storage Account na Azure
