@@ -12,9 +12,9 @@ Baixe o Docker desktop de acordo com seu sistema operacional (se for Windows ele
 * MAC/OS - https://desktop.docker.com/mac/main/arm64/Docker.dmg?utm_source=docker&utm_medium=webreferral&utm_campaign=dd-smartbutton&utm_location=module
 * Linux - https://docs.docker.com/desktop/linux/install/
 
-Siga a orientação do próprio site para fazer a instalação mas não tem muito segredo e pra saber qual a função do Docker vou deixar um videozinho rápido (8 minutos) pra você sair do zero.
+Siga a orientação do próprio site para fazer a instalação mas não tem muito segredo e pra saber qual a função do Docker vou deixar um videozinho rápido (12 minutos) pra você sair do zero.
 
-https://www.youtube.com/watch?v=PgqeQq4mVrU)](https://www.youtube.com/watch?v=ntbpIfS44Gw
+[![O que é o Docker?](https://img.youtube.com/vi/ntbpIfS44Gw/0.jpg)](https://www.youtube.com/watch?v=ntbpIfS44Gw)
 
 ## Instalando o Airflow
 Com o Docker instalado, vamos fazer o Download do `astro cli` que vai nos auxiliar na criação de um Airflow básico pra podermos dar sequência ao nosso projeto.
