@@ -37,7 +37,7 @@ cd pasta
 ## Instalando o Python
 Vamos rodar algumas coisinhas em Python, primeiro de tudo, se você já é programador nem vem zuar meus códigos (sou péssimo em programação mas atinjo meus objetivos, rs). Teremos que instalar o Python, no meu caso estou usando a versão 3.11 do Python (a mais recente no momento), para instalar no seu computador segue os links para cada sistema operacional.
 * Windows - https://www.python.org/ftp/python/3.11.1/python-3.11.1-amd64.exe
-* Linux - hhttps://www.python.org/ftp/python/3.11.1/Python-3.11.1.tar.xz
+* Linux - https://www.python.org/ftp/python/3.11.1/Python-3.11.1.tar.xz
 * MAC/OS - https://www.python.org/ftp/python/3.11.1/python-3.11.1-macos11.pkg
 
 Não tem muito segredo pra instalar, mas assim que terminar, rode o comando abaixo no seu CMD ou no Terminal de acordo com o sistema operacional que você está usando.
