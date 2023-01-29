@@ -1,10 +1,10 @@
 # Pontos necessários para essa fase:
-** Instalação do Docker na sua máquina
-** Criação de uma conta na Azure (use o tempo free caso não tenha, é de graça)
-** Criação de um Storage Account na Azure
-** Instalação do Airflow no seu Docker
-** Ter um editor de texto instalado na sua maquina, preferencialmente o Visual Studio
-** Seguir certinho os passos desse tutorial ;)
+* Instalação do Docker na sua máquina
+* Criação de uma conta na Azure (use o tempo free caso não tenha, é de graça)
+* Criação de um Storage Account na Azure
+* Instalação do Airflow no seu Docker
+* Ter um editor de texto instalado na sua maquina, preferencialmente o Visual Studio
+* Seguir certinho os passos desse tutorial ;)
 
 ## Instalando o Docker
 Baixe o Docker desktop de acordo com seu sistema operacional (se for Windows ele precisa ser PRO)
