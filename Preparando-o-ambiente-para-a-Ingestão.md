@@ -1,10 +1,10 @@
 # Pontos necessários para essa fase:
 * [Instalação do Docker na sua máquina](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-docker)
+* Ter um editor de texto instalado na sua maquina, preferencialmente o Visual Studio
 * [Instalação do Airflow no seu Docker](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-airflow)
 * [Instalação do Python](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-python)
 * Criação de uma conta na Azure (use o trial caso não tenha, é de graça)
 * Criação de um Storage Account na Azure
-* Ter um editor de texto instalado na sua maquina, preferencialmente o Visual Studio
 * Seguir certinho os passos desse tutorial ;)
 
 ## Instalando o Docker
@@ -26,6 +26,16 @@ O Airflow que vamos usar é suportado por uma empresa chamada Astronomer, ele en
 * MAC/OS - https://docs.astronomer.io/astro/cli/install-cli?tab=mac#install-the-astro-cli
 * Linux - https://docs.astronomer.io/astro/cli/install-cli?tab=linux#install-the-astro-cli
 
+### Instalando o Editor de Texto
+Nesse projeto vamos usar o `Visual Studio Code`, se você não conhece só baixa ele e instala, vou deixar o link de download ai fácil, caso já conheça e seja desses, "ai prefiro, o outro", para o bom andamento desse tutorial recomendo que você use esse, pois algumas funcionalidades desse projeto dependem diretamente dele.
+
+Segue abaixo o link para Download de acordo com seu Sistema Operacional:
+* Windows - https://code.visualstudio.com/docs/?dv=win
+* MAC/OS - https://code.visualstudio.com/docs/?dv=osx
+* Linux
+   * DEB - https://code.visualstudio.com/docs/?dv=linux64_deb
+   * RPM - https://code.visualstudio.com/docs/?dv=linux64_rpm
+
 ### Subindo o ambiente Airflow no Docker
 Usando o `astro cli` vamos iniciar o projeto e rodar um start, ele se carrega de baixar todas as imagens necessárias, se você nunca fez vai ficar besta com a facilidade.
 
@@ -35,6 +45,8 @@ Usando o `astro cli` vamos iniciar o projeto e rodar um start, ele se carrega de
 mkdir pasta
 cd pasta
 ```
+No meu caso, eu fiz o download desse repositório pra minha maquina, lá já tem toda a estrutura de pastas corretinho, 
+
 ## Instalando o Python
 Vamos rodar algumas coisinhas em Python, primeiro de tudo, se você já é programador nem vem zuar meus códigos (sou péssimo em programação mas atinjo meus objetivos, rs). Teremos que instalar o Python, no meu caso estou usando a versão 3.11 do Python (a mais recente no momento), para instalar no seu computador segue os links para cada sistema operacional.
 * Windows - https://www.python.org/ftp/python/3.11.1/python-3.11.1-amd64.exe
