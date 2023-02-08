@@ -5,7 +5,7 @@
 * [Instalação o astro cli](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-astro-cli)
 * [Instalação do Python](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-python)
 * [Instalação as extensões necessárias no VSCode](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-extens%C3%B5es-no-vscode)
-* [Baixar nosso repositório]()
+* [Baixar nosso repositório](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#baixar-reposit%C3%B3rio-do-projeto)
 * [Instalação do Airflow no Docker](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-extens%C3%B5es-no-vscode)
 * [Criação de conta Gratuita na Azure](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#criando-uma-conta-na-azure)
 * [Criando um Storage Account na Azure](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#criando-uma-conta-na-azure)
