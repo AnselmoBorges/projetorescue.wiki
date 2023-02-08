@@ -100,10 +100,13 @@ Esse comando vai fazer o download da pasta do nosso projeto trazendo todos os ar
 Usando o `astro cli` vamos iniciar o projeto e rodar um start, ele se carrega de baixar todas as imagens necessárias, se você nunca fez vai ficar besta com a facilidade.
 
 1. Se você clonou o repositório como o indicado no passo de instalação do Editor de texto, basta entrar nesse path `projetorescue\ingestao\airflow`, já existem os arquivos de quando eu criei aqui, mas rodando denovo ele recria pro seu ambiente, se pedir pra sobrescrever, pode autorizar, faça pelo terminal ou CMD no Windows.
+
+**Antes de rodar certifique que seu Docker está funcionando (basta iniciar o Docker Desktop)
+
 ```
-cd projetorescue/ingestao/airflow
-airflow dev init
-airflow dev start
+cd projetorescue\ingestao\airflow
+c:\users\<SEU_USUARIO>\astro.exe dev init
+c:\users\<SEU_USUARIO>\astro.exe dev start
 ```
 Esses comandos vão baixar todos os arquivos necessários para criar o container do airflow, baixar as imagens e iniciar o serviço. O Airflow vai subir no endereço abaixo e vai pedir um usuário e uma senha onde o usuário é `admin` e a senha é `admin`.
 
