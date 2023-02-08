@@ -23,6 +23,7 @@ Siga a orientação do próprio site para fazer a instalação mas não tem muit
 Pra poder realizar o download dos repositórios referêntes a esse Hands On, vamos precisar instalar o Git-scm, uma ferramenta linha de comando que nos permite interagir com repositórios de código na web, onde podemos fazer controle de versão e muito mais. Caso queira saber mais sobre o GIT e o que ele faz segue esse videozinho também que pode te ajudar.
 
 [![O que é o Git?](https://img.youtube.com/vi/E6fK7-O8Ow0/0.jpg)](https://youtu.be/E6fK7-O8Ow0)
+
 Segue um link do post do vídeo sobre o Git - https://blog.betrybe.com/tecnologia/git-e-github/
 
 Vamos baixar o Git-scm nesses links abaixo de acordo com seu sistema operacional:
