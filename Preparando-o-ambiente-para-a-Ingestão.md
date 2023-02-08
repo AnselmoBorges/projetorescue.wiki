@@ -21,6 +21,7 @@ Siga a orientação do próprio site para fazer a instalação mas não tem muit
 
 [![O que é o Docker?](https://img.youtube.com/vi/ntbpIfS44Gw/0.jpg)](https://www.youtube.com/watch?v=ntbpIfS44Gw)
 
+**O Docker precisa de restart pro WLS funcionar, reinicie**
 
 ## Instalando o Git-scm
 Pra poder realizar o download dos repositórios referêntes a esse Hands On, vamos precisar instalar o Git-scm, uma ferramenta linha de comando que nos permite interagir com repositórios de código na web, onde podemos fazer controle de versão e muito mais. Caso queira saber mais sobre o GIT e o que ele faz segue esse videozinho também que pode te ajudar.
