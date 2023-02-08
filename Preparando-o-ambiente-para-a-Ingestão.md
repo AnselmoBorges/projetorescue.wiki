@@ -5,6 +5,7 @@
 * [Instalação o astro cli](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-astro-cli)
 * [Instalação do Python](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-python)
 * [Instalação as extensões necessárias no VSCode](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-extens%C3%B5es-no-vscode)
+* [Baixar nosso repositório]()
 * [Instalação do Airflow no Docker](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-extens%C3%B5es-no-vscode)
 * [Criação de conta Gratuita na Azure](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#criando-uma-conta-na-azure)
 * [Criando um Storage Account na Azure](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#criando-uma-conta-na-azure)
@@ -87,6 +88,13 @@ Pensei nisso também, vai lá, faz esse cursinho e quando terminar volta, pois a
 Agora vamos voltar para o VSCode e instalar algumas extensões que vão nos auxiliar no andamento desse lab. Vamos na aba dos 4 quadradinhos (Extensões) e vamos buscar por `python`, o primeiro que aparece é o da Microsoft, instale a extensão, depois ele vai te recomendar instalar o do `Docker`, instale também, qualquer duvida veja o vídeo de instalação.
 
 Outra extensão desejada é a do `Jupyter`, vá novamente em extensões, procure por ela e instale.
+
+## Baixar repositório do projeto
+Vamos agora usar o git que configuramos para baixar o repositório do projeto, usando o terminal ou o CMD no Windows copiamos o comando abaixo, colamos e executamos.
+```
+git clone https://github.com/AnselmoBorges/projetorescue.git
+```
+Esse comando vai fazer o download da pasta do nosso projeto trazendo todos os arquivos necessários para esse lab, demora no maximo uns 2 minutinhos dependendo da sua internet.
 
 ## Instalando o Airflow no Docker
 Usando o `astro cli` vamos iniciar o projeto e rodar um start, ele se carrega de baixar todas as imagens necessárias, se você nunca fez vai ficar besta com a facilidade.
