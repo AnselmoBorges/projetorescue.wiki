@@ -53,8 +53,6 @@ Com o Docker e o git instalados, vamos fazer o Download do `astro cli` que vai n
 * MAC/OS - https://docs.astronomer.io/astro/cli/install-cli?tab=mac#install-the-astro-cli
 * Linux - https://docs.astronomer.io/astro/cli/install-cli?tab=linux#install-the-astro-cli
 
-
-
 ## Instalando o Python
 Vamos rodar algumas coisinhas em Python, primeiro de tudo, se você já é programador nem vem zuar meus códigos (sou péssimo em programação mas atinjo meus objetivos, rs). Teremos que instalar o Python, no meu caso estou usando a versão 3.11 do Python (a mais recente no momento), para instalar no seu computador segue os links para cada sistema operacional.
 * Windows - https://www.python.org/ftp/python/3.11.1/python-3.11.1-amd64.exe
@@ -80,6 +78,11 @@ No terminal ou no CMD do Windows rode o comando abaixo
 ```
 pip install pandas xlrd
 ```
+
+### Mas Anselmo, não sei python!
+Pensei nisso também, vai lá, faz esse cursinho e quando terminar volta, pois ai você vai entender melhor a parte do Airflow que é toda Python, vai sem pressa, aprenda e volte, esse material não vai sumir daqui. Segue abaixo link do cursinho gratuíto.
+* Curso de Python para Iniciantes - https://learn.microsoft.com/pt-br/training/paths/beginner-python/
+
 ## Instalando extensões no VSCode
 Agora vamos voltar para o VSCode e instalar algumas extensões que vão nos auxiliar no andamento desse lab. Vamos na aba dos 4 quadradinhos (Extensões) e vamos buscar por `python`, o primeiro que aparece é o da Microsoft, instale a extensão, depois ele vai te recomendar instalar o do `Docker`, instale também, qualquer duvida veja o vídeo de instalação.
 
