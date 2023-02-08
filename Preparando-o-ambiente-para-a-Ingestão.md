@@ -4,7 +4,8 @@
 * [Ter um editor de texto instalado na sua maquina](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-editor-de-texto)
 * [Instalação o astro cli](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-astro-cli)
 * [Instalação do Python](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-python)
-* [Instalação as extensões necessárias no VSCode]()
+* [Instalação as extensões necessárias no VSCode](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-extens%C3%B5es-no-vscode)
+* [Instalação do Airflow no Docker](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-extens%C3%B5es-no-vscode)
 * [Criação de conta Gratuita na Azure](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#criando-uma-conta-na-azure)
 * [Criando um Storage Account na Azure](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#criando-uma-conta-na-azure)
 * Seguir certinho os passos desse tutorial ;)
@@ -52,21 +53,7 @@ Com o Docker e o git instalados, vamos fazer o Download do `astro cli` que vai n
 * MAC/OS - https://docs.astronomer.io/astro/cli/install-cli?tab=mac#install-the-astro-cli
 * Linux - https://docs.astronomer.io/astro/cli/install-cli?tab=linux#install-the-astro-cli
 
-## Instalando o Airflow no Docker
-Usando o `astro cli` vamos iniciar o projeto e rodar um start, ele se carrega de baixar todas as imagens necessárias, se você nunca fez vai ficar besta com a facilidade.
 
-1. Se você clonou o repositório como o indicado no passo de instalação do Editor de texto, basta entrar nesse path `projetorescue\ingestao\airflow`, já existem os arquivos de quando eu criei aqui, mas rodando denovo ele recria pro seu ambiente, se pedir pra sobrescrever, pode autorizar, faça pelo terminal ou CMD no Windows.
-```
-cd projetorescue/ingestao/airflow
-airflow dev init
-airflow dev start
-```
-Esses comandos vão baixar todos os arquivos necessários para criar o container do airflow, baixar as imagens e iniciar o serviço. O Airflow vai subir no endereço abaixo e vai pedir um usuário e uma senha onde o usuário é `admin` e a senha é `admin`.
-
-Se deu tudo certo tente acessar por esse endereço na sua maquina: http://localhost:8080/home
-
-Tem que aparecer uma tela assim:
-![Login Airflow](https://github.com/AnselmoBorges/projetorescue/blob/main/imagens/login_airflow.png)
 
 ## Instalando o Python
 Vamos rodar algumas coisinhas em Python, primeiro de tudo, se você já é programador nem vem zuar meus códigos (sou péssimo em programação mas atinjo meus objetivos, rs). Teremos que instalar o Python, no meu caso estou usando a versão 3.11 do Python (a mais recente no momento), para instalar no seu computador segue os links para cada sistema operacional.
@@ -97,6 +84,22 @@ pip install pandas xlrd
 Agora vamos voltar para o VSCode e instalar algumas extensões que vão nos auxiliar no andamento desse lab. Vamos na aba dos 4 quadradinhos (Extensões) e vamos buscar por `python`, o primeiro que aparece é o da Microsoft, instale a extensão, depois ele vai te recomendar instalar o do `Docker`, instale também, qualquer duvida veja o vídeo de instalação.
 
 Outra extensão desejada é a do `Jupyter`, vá novamente em extensões, procure por ela e instale.
+
+## Instalando o Airflow no Docker
+Usando o `astro cli` vamos iniciar o projeto e rodar um start, ele se carrega de baixar todas as imagens necessárias, se você nunca fez vai ficar besta com a facilidade.
+
+1. Se você clonou o repositório como o indicado no passo de instalação do Editor de texto, basta entrar nesse path `projetorescue\ingestao\airflow`, já existem os arquivos de quando eu criei aqui, mas rodando denovo ele recria pro seu ambiente, se pedir pra sobrescrever, pode autorizar, faça pelo terminal ou CMD no Windows.
+```
+cd projetorescue/ingestao/airflow
+airflow dev init
+airflow dev start
+```
+Esses comandos vão baixar todos os arquivos necessários para criar o container do airflow, baixar as imagens e iniciar o serviço. O Airflow vai subir no endereço abaixo e vai pedir um usuário e uma senha onde o usuário é `admin` e a senha é `admin`.
+
+Se deu tudo certo tente acessar por esse endereço na sua maquina: http://localhost:8080/home
+
+Tem que aparecer uma tela assim:
+![Login Airflow](https://github.com/AnselmoBorges/projetorescue/blob/main/imagens/login_airflow.png)
 
 ## Criando uma conta na Azure
 O conteúdo desse projeto vai ser feito com ferramentas da Azure, você pode fazer na sua Cloud porém ele funcionar é por sua conta e risco, esse tutorial garante o funcionamento em Azure (eu aviso isso pois sou esse tipo de teimoso que fala "ah mas eu tenho AWS vou fazer no meu!" rs. Caso você não tenha uma conta na Azure crie uma, mas você vai precisar de um cartão de crédito (FIQUE TRANQUILO POIS NÃO VAI COBRAR NADA, PELO MENOS NÃO SE VOCÊ SEGUIR OS PASSOS DESSE TUTORIAL!). 
