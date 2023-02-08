@@ -95,6 +95,10 @@ No terminal ou no CMD do Windows rode o comando abaixo
 ```
 pip install pandas xlrd
 ```
+## Instalando extensões no VSCode
+Agora vamos voltar para o VSCode e instalar algumas extensões que vão nos auxiliar no andamento desse lab. Vamos na aba dos 4 quadradinhos (Extensões) e vamos buscar por `python`, o primeiro que aparece é o da Microsoft, instale a extensão, depois ele vai te recomendar instalar o do `Docker`, instale também, qualquer duvida veja o vídeo de instalação.
+
+Outra extensão desejada é a do `Jupyter`, vá novamente em extensões, procure por ela e instale.
 
 ## Criando uma conta na Azure
 O conteúdo desse projeto vai ser feito com ferramentas da Azure, você pode fazer na sua Cloud porém ele funcionar é por sua conta e risco, esse tutorial garante o funcionamento em Azure (eu aviso isso pois sou esse tipo de teimoso que fala "ah mas eu tenho AWS vou fazer no meu!" rs. Caso você não tenha uma conta na Azure crie uma, mas você vai precisar de um cartão de crédito (FIQUE TRANQUILO POIS NÃO VAI COBRAR NADA, PELO MENOS NÃO SE VOCÊ SEGUIR OS PASSOS DESSE TUTORIAL!). 
