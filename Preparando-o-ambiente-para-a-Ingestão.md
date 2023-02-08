@@ -1,5 +1,6 @@
 # Pontos necessários para essa fase:
 * [Instalação do Docker na sua máquina](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-docker)
+* [Instalação do WSL]()
 * [Instalação do Git-scm na sua máquina](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-git-scm)
 * [Ter um editor de texto instalado na sua maquina](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-editor-de-texto)
 * [Instalação o astro cli](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-astro-cli)
@@ -22,6 +23,10 @@ Siga a orientação do próprio site para fazer a instalação mas não tem muit
 [![O que é o Docker?](https://img.youtube.com/vi/ntbpIfS44Gw/0.jpg)](https://www.youtube.com/watch?v=ntbpIfS44Gw)
 
 **O Docker precisa de restart pro WLS funcionar, reinicie**
+
+## Instalação do WSL 
+O computador precisa que o Hypervision seja ativado e o WSL seja instalado para que o Docker funcione na sua maquina, segue o link abaixo para download, instale e reinicie o computador.
+* WSL - https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi
 
 ## Instalando o Git-scm
 Pra poder realizar o download dos repositórios referêntes a esse Hands On, vamos precisar instalar o Git-scm, uma ferramenta linha de comando que nos permite interagir com repositórios de código na web, onde podemos fazer controle de versão e muito mais. Caso queira saber mais sobre o GIT e o que ele faz segue esse videozinho também que pode te ajudar.
