@@ -1,5 +1,3 @@
-
-
 # IMPORTANTE
 Fiz todo o material no meu MAC mas pra simular esse passo a passo fiz num note Windows 10 que tenho aqui, ele é um I3 com 8GB de RAM e 500GB de disco, não é um note de ponta, portanto o final dessa instalação sugerida ficou bem pesado, dá pra usar mas tá bem lento, recomendo o uso de um computador um pouco melhor.
 
@@ -47,6 +45,35 @@ Vamos baixar o Git-scm nesses links abaixo de acordo com seu sistema operacional
 
 Pro Windows a instalação é bem "next > next > finish" e pros demais sistemas operacionais siga o roteiro dos links.
 
+## Instalando o Python
+Vamos rodar algumas coisinhas em Python, primeiro de tudo, se você já é programador nem vem zuar meus códigos (sou péssimo em programação mas atinjo meus objetivos, rs). Teremos que instalar o Python, no meu caso estou usando a versão 3.11 do Python (a mais recente no momento), para instalar no seu computador segue os links para cada sistema operacional.
+* Windows - https://www.python.org/ftp/python/3.11.1/python-3.11.1-amd64.exe
+* Linux - https://www.python.org/ftp/python/3.11.1/Python-3.11.1.tar.xz
+* MAC/OS - https://www.python.org/ftp/python/3.11.1/python-3.11.1-macos11.pkg
+
+Não tem muito segredo pra instalar, mas assim que terminar, rode o comando abaixo no seu CMD ou no Terminal de acordo com o sistema operacional que você está usando.
+
+```
+python --version
+```
+Se retornar algo mais ou menos assim, tá tudo certo!
+```
+Python 3.11.1
+```
+
+### Instalando pré requisitos do Python
+Precisamos baixar alguns modulos usando o utilitário `pip` do python, esses caras são:
+* **pandas** - pra poder trabalhar com os dados das nossas tabelas no formato de dataframe
+* **xlrd** - vai servir pra converter o formato dos arquivos de `.xls` para `.csv`
+
+No terminal ou no CMD do Windows rode o comando abaixo
+```
+pip install pandas xlrd
+```
+### Mas Anselmo, não sei python!
+Pensei nisso também, vai lá, faz esse cursinho e quando terminar volta, pois ai você vai entender melhor a parte do Airflow que é toda Python, vai sem pressa, aprenda e volte, esse material não vai sumir daqui. Segue abaixo link do cursinho gratuíto.
+* Curso de Python para Iniciantes - https://learn.microsoft.com/pt-br/training/paths/beginner-python/
+
 ## Instalando o Editor de Texto
 Nesse projeto vamos usar o `Visual Studio Code`, se você não conhece só baixa ele e instala, vou deixar o link de download ai fácil, caso já conheça e seja desses, "ai prefiro, o outro", para o bom andamento desse tutorial recomendo que você use esse, pois algumas funcionalidades desse projeto dependem diretamente dele.
 
@@ -79,41 +106,6 @@ Por padrão o comando `astro` não vai estar disponível de qualquer diretório,
 copy astro.exe %USERPROFILE%\AppData\Local\Microsoft\WindowsApps
 ```
 Com essa copia realizada o comando pode ser executado de qualquer diretório do prompt.
-
-## Instalando o Python
-Vamos rodar algumas coisinhas em Python, primeiro de tudo, se você já é programador nem vem zuar meus códigos (sou péssimo em programação mas atinjo meus objetivos, rs). Teremos que instalar o Python, no meu caso estou usando a versão 3.11 do Python (a mais recente no momento), para instalar no seu computador segue os links para cada sistema operacional.
-* Windows - https://www.python.org/ftp/python/3.11.1/python-3.11.1-amd64.exe
-* Linux - https://www.python.org/ftp/python/3.11.1/Python-3.11.1.tar.xz
-* MAC/OS - https://www.python.org/ftp/python/3.11.1/python-3.11.1-macos11.pkg
-
-Não tem muito segredo pra instalar, mas assim que terminar, rode o comando abaixo no seu CMD ou no Terminal de acordo com o sistema operacional que você está usando.
-
-```
-python --version
-```
-Se retornar algo mais ou menos assim, tá tudo certo!
-```
-Python 3.11.1
-```
-
-### Instalando pré requisitos do Python
-Precisamos baixar alguns modulos usando o utilitário `pip` do python, esses caras são:
-* **pandas** - pra poder trabalhar com os dados das nossas tabelas no formato de dataframe
-* **xlrd** - vai servir pra converter o formato dos arquivos de `.xls` para `.csv`
-
-No terminal ou no CMD do Windows rode o comando abaixo
-```
-pip install pandas xlrd
-```
-
-### Mas Anselmo, não sei python!
-Pensei nisso também, vai lá, faz esse cursinho e quando terminar volta, pois ai você vai entender melhor a parte do Airflow que é toda Python, vai sem pressa, aprenda e volte, esse material não vai sumir daqui. Segue abaixo link do cursinho gratuíto.
-* Curso de Python para Iniciantes - https://learn.microsoft.com/pt-br/training/paths/beginner-python/
-
-## Instalando extensões no VSCode
-Agora vamos voltar para o VSCode e instalar algumas extensões que vão nos auxiliar no andamento desse lab. Vamos na aba dos 4 quadradinhos (Extensões) e vamos buscar por `python`, o primeiro que aparece é o da Microsoft, instale a extensão, depois ele vai te recomendar instalar o do `Docker`, instale também, qualquer duvida veja o vídeo de instalação.
-
-Outra extensão desejada é a do `Jupyter`, vá novamente em extensões, procure por ela e instale.
 
 ## Baixar repositório do projeto
 Vamos agora usar o git que configuramos para baixar o repositório do projeto, usando o terminal ou o CMD no Windows copiamos o comando abaixo, colamos e executamos.
