@@ -59,7 +59,6 @@ Se retornar algo mais ou menos assim, tá tudo certo!
 ```
 Python 3.11.1
 ```
-
 ### Instalando pré requisitos do Python
 Precisamos baixar alguns modulos usando o utilitário `pip` do python, esses caras são:
 * **pandas** - pra poder trabalhar com os dados das nossas tabelas no formato de dataframe
@@ -83,7 +82,18 @@ Segue abaixo o link para Download de acordo com seu Sistema Operacional:
    * DEB - https://code.visualstudio.com/docs/?dv=linux64_deb
    * RPM - https://code.visualstudio.com/docs/?dv=linux64_rpm
 
-Com o Visual Studio Code instalado recomendo você usar o recurso `clonar repositório` onde você clona o repositório desse projeto pra sua máquina, já trazendo todos os documentos necessários para esse projeto, os dados e a estrutura de pastas que vamos usar, isso vai facilitar muito o processo. 
+Com o Visual Studio Code instalado recomendo você usar o recurso `clonar repositório` onde você clona o repositório desse projeto pra sua máquina, já trazendo todos os documentos necessários para esse projeto, os dados e a estrutura de pastas que vamos usar, isso vai facilitar muito o processo.
+
+A URL do repositório segue abaixo:
+* https://github.com/AnselmoBorges/projetorescue.git
+
+### Baixar repositório do projeto (modo raiz)
+Caso queira baixar o repositório de outra forma, podemos agora usar o Git que configuramos para baixar o projeto, usando o terminal ou o CMD no Windows copiamos o comando abaixo, colamos e executamos.
+```
+cd Documentos
+git clone https://github.com/AnselmoBorges/projetorescue.git
+```
+Esse comando vai fazer o download da pasta do nosso projeto trazendo todos os arquivos necessários para esse lab, demora no máximo uns 2 minutinhos dependendo da sua internet.
 
 ### Instalando extensões
 Na lateral direita quando você abrir o VSCode pela primeira vez, vai aparecer algumas recomendações de instalação de extensões como o pacote de linguagem para o Português e a extensão do Docker. No canto esquerdo tem um menuzinho com uns ícones e um deles tem 4 quadrados, é o ícone de extensões, você vai clicar nele e procurar por essas extensões:
@@ -93,23 +103,17 @@ Na lateral direita quando você abrir o VSCode pela primeira vez, vai aparecer a
 ### Configurando o Interpretador Python
 Vamos abri o menu de configurações digitando `ctrl+shift+f` e escrever `python interpreter`, se a instalação do Python solicitada no passo anterior foi feita com sucesso já vai aparecer o 3.11 como opção, escolha e dê `enter`.
 
-## Baixar repositório do projeto
-Vamos agora usar o git que configuramos para baixar o repositório do projeto, usando o terminal ou o CMD no Windows copiamos o comando abaixo, colamos e executamos.
-```
-git clone https://github.com/AnselmoBorges/projetorescue.git
-```
-Esse comando vai fazer o download da pasta do nosso projeto trazendo todos os arquivos necessários para esse lab, demora no maximo uns 2 minutinhos dependendo da sua internet.
-
 ## Instalando o Astro CLI
 Com o Docker e o Git instalados, vamos fazer o Download do `astro cli` que vai nos auxiliar na criação de um Airflow básico pra podermos dar sequência ao nosso projeto. O Airflow que vamos usar é suportado por uma empresa chamada Astronomer, ele encapsula o Airflow e usa com as ferramentas deles, tipo essa que vamos instalar o `astro cli`, é bem simples, não precisa se assustar. Segue o link com o processo de instalação para cada Sistema Operacional:
 * Windows - https://docs.astronomer.io/astro/cli/install-cli?tab=windows#install-the-astro-cli
 * MAC/OS - https://docs.astronomer.io/astro/cli/install-cli?tab=mac#install-the-astro-cli
 * Linux - https://docs.astronomer.io/astro/cli/install-cli?tab=linux#install-the-astro-cli
 
-### Configurando a variável de ambientes
-Por padrão o comando `astro` não vai estar disponível de qualquer diretório, usando o CMD vá no diretório onde o binário do astro está e copie para o diretório do comando a seguir.
+### Colocando o Astro no Path
+Por padrão o comando `astro` não vai estar disponível de qualquer diretório, usando o CMD vá no diretório onde o binário do astro está (no meu caso a pasta Download) e copie para o diretório do comando a seguir.
 ```
-copy astro.exe %USERPROFILE%\AppData\Local\Microsoft\WindowsApps
+cd Download
+copy astro_1.10.0_windows_amd64.exe %USERPROFILE%\AppData\Local\Microsoft\WindowsApps\astro.exe 
 ```
 Com essa copia realizada o comando pode ser executado de qualquer diretório do prompt.
 
@@ -121,9 +125,9 @@ Usando o `astro cli` vamos iniciar o projeto e rodar um start, ele se carrega de
 **Antes de rodar certifique que seu Docker está funcionando (basta iniciar o Docker Desktop)
 
 ```
-cd projetorescue\ingestao\airflow
-c:\users\<SEU_USUARIO>\astro.exe dev init
-c:\users\<SEU_USUARIO>\astro.exe dev start
+cd Documentos\projetorescue\ingestao\airflow
+astro dev init
+astro dev start
 ```
 Esses comandos vão baixar todos os arquivos necessários para criar o container do airflow, baixar as imagens e iniciar o serviço. O Airflow vai subir no endereço abaixo e vai pedir um usuário e uma senha onde o usuário é `admin` e a senha é `admin`.
 
@@ -131,6 +135,9 @@ Se deu tudo certo tente acessar por esse endereço na sua maquina: http://localh
 
 Tem que aparecer uma tela assim:
 ![Login Airflow](https://github.com/AnselmoBorges/projetorescue/blob/main/imagens/login_airflow.png)
+
+
+** OBS: O Airflow é composto por 4 containers (WebServer, Scheduler, um que não lembro agora e um Postgres), ele é pesadinho, no meu caso usou 5Gb dos meus 8 do notebook, pode ser que seu PC fique lento assim que subir tudo**
 
 ## Criando uma conta na Azure
 O conteúdo desse projeto vai ser feito com ferramentas da Azure, você pode fazer na sua Cloud porém ele funcionar é por sua conta e risco, esse tutorial garante o funcionamento em Azure (eu aviso isso pois sou esse tipo de teimoso que fala "ah mas eu tenho AWS vou fazer no meu!" rs. Caso você não tenha uma conta na Azure crie uma, mas você vai precisar de um cartão de crédito (FIQUE TRANQUILO POIS NÃO VAI COBRAR NADA, PELO MENOS NÃO SE VOCÊ SEGUIR OS PASSOS DESSE TUTORIAL!). 
@@ -154,11 +161,3 @@ No nosso caso vamos criar:
 Todos os dados de entrada na Azure são gratuito, se eu mandar 1 Terabyte de dados pra lá o custo é zero, a tarifação é feita em cima da consulta desse dado, quando formos mais a diante explico novamente.
 
 Segue um videozinho explicando esse procedimento (se não tiver aqui ainda me cobre!)
-
-
-
-
-
-
-
-
