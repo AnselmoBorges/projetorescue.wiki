@@ -7,9 +7,8 @@ Fiz todo o material no meu MAC mas pra simular esse passo a passo fiz num note W
 * [Instalação do Git-scm na sua máquina](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-git-scm)
 * [Instalação do Python](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-python)
 * [Ter um editor de texto instalado na sua maquina](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-editor-de-texto)
--cli)
 * [Baixar nosso repositório](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#baixar-reposit%C3%B3rio-do-projeto)
-* [Instalação o astro cli](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-astro
+* [Instalação o astro cli](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-astro-cli)
 * [Instalação do Airflow no Docker](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-extens%C3%B5es-no-vscode)
 * [Criação de conta Gratuita na Azure](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#criando-uma-conta-na-azure)
 * [Criando um Storage Account na Azure](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#criando-uma-conta-na-azure)
