@@ -1,3 +1,8 @@
+
+
+# IMPORTANTE
+Fiz todo o material no meu MAC mas pra simular esse passo a passo fiz num note Windows 10 que tenho aqui, ele é um I3 com 8GB de RAM e 500GB de disco, não é um note de ponta, portanto o final dessa instalação sugerida ficou bem pesado, dá pra usar mas tá bem lento, recomendo o uso de um computador um pouco melhor.
+
 # Pontos necessários para essa fase:
 * [Instalação do Docker na sua máquina](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-docker)
 * [Instalação do WSL](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instala%C3%A7%C3%A3o-do-wsl)
@@ -5,7 +10,7 @@
 * [Ter um editor de texto instalado na sua maquina](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-editor-de-texto)
 * [Instalação o astro cli](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-astro-cli)
 * [Instalação do Python](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-o-python)
-* [Instalação as extensões necessárias no VSCode](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-extens%C3%B5es-no-vscode)
+* [Instalação as extensões necessárias no VSCode](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-extens%C3%B5es-no-vscotode)
 * [Baixar nosso repositório](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#baixar-reposit%C3%B3rio-do-projeto)
 * [Instalação do Airflow no Docker](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#instalando-extens%C3%B5es-no-vscode)
 * [Criação de conta Gratuita na Azure](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o#criando-uma-conta-na-azure)
@@ -54,11 +59,26 @@ Segue abaixo o link para Download de acordo com seu Sistema Operacional:
 
 Com o Visual Studio Code instalado recomendo você usar o recurso `clonar repositório` onde você clona o repositório desse projeto pra sua máquina, já trazendo todos os documentos necessários para esse projeto, os dados e a estrutura de pastas que vamos usar, isso vai facilitar muito o processo. Talvez seja necessário a instalação de alguns plugins como Git, Docker e configurar o interpretador Python que vamos usar. Caso tenha alguma dificuldade em como fazer, aguarde o videozinho que vai dar uma facilitada, (se não tiver aqui ainda me cobre).
 
+### Instalando extensões
+Na lateral direita quando você abrir o VSCode pela primeira vez, vai aparecer algumas recomendações de instalação de extensões como o pacote de linguagem para o Português e a extensão do Docker. No canto esquerdo tem um menuzinho com uns ícones e um deles tem 4 quadrados, é o ícone de extensões, você vai clicar nele e procurar por essas extensões:
+* **Python:** Vai instalar um interpretador de código em Python, que auto completa conforme você desenvolve, o Jupyter pro VSCode que vou mostrar mais pra frente e outras funcionalidades.
+* **Docker:** Caso não tenha sido exibido logo de cara
+
+### Configurando o Interpretador Python
+Vamos abri o menu de configurações digitando `ctrl+shift+f` e escrever `python interpreter`, se a instalação do Python solicitada no passo anterior foi feita com sucesso já vai aparecer o 3.11 como opção, escolha e dê `enter`.
+
 ## Instalando o Astro CLI
-Com o Docker e o git instalados, vamos fazer o Download do `astro cli` que vai nos auxiliar na criação de um Airflow básico pra podermos dar sequência ao nosso projeto. O Airflow que vamos usar é suportado por uma empresa chamada Astronomer, ele encapsula o Airflow e usa com as ferramentas deles, tipo essa que vamos instalar o `astro cli`, é bem simples, não precisa se assustar. Segue o link com o processo de instalação para cada Sistema Operacional:
+Com o Docker e o Git instalados, vamos fazer o Download do `astro cli` que vai nos auxiliar na criação de um Airflow básico pra podermos dar sequência ao nosso projeto. O Airflow que vamos usar é suportado por uma empresa chamada Astronomer, ele encapsula o Airflow e usa com as ferramentas deles, tipo essa que vamos instalar o `astro cli`, é bem simples, não precisa se assustar. Segue o link com o processo de instalação para cada Sistema Operacional:
 * Windows - https://docs.astronomer.io/astro/cli/install-cli?tab=windows#install-the-astro-cli
 * MAC/OS - https://docs.astronomer.io/astro/cli/install-cli?tab=mac#install-the-astro-cli
 * Linux - https://docs.astronomer.io/astro/cli/install-cli?tab=linux#install-the-astro-cli
+
+### Configurando a variável de ambientes
+Por padrão o comando `astro` não vai estar disponível de qualquer diretório, usando o CMD vá no diretório onde o binário do astro está e copie para o diretório do comando a seguir.
+```
+copy astro.exe %USERPROFILE%\AppData\Local\Microsoft\WindowsApps
+```
+Com essa copia realizada o comando pode ser executado de qualquer diretório do prompt.
 
 ## Instalando o Python
 Vamos rodar algumas coisinhas em Python, primeiro de tudo, se você já é programador nem vem zuar meus códigos (sou péssimo em programação mas atinjo meus objetivos, rs). Teremos que instalar o Python, no meu caso estou usando a versão 3.11 do Python (a mais recente no momento), para instalar no seu computador segue os links para cada sistema operacional.
