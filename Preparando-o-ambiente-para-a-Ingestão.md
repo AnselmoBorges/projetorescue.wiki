@@ -65,6 +65,7 @@ Precisamos baixar alguns modulos usando o utilitário `pip` do python, esses car
 
 No terminal ou no CMD do Windows rode o comando abaixo
 ```
+python -m pip install --upgrade pip
 pip install pandas xlrd
 ```
 ### Mas Anselmo, não sei python!
