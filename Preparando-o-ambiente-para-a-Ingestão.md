@@ -112,7 +112,7 @@ Com o Docker e o Git instalados, vamos fazer o Download do `astro cli` que vai n
 ### Colocando o Astro no Path
 Por padrão o comando `astro` não vai estar disponível de qualquer diretório, usando o CMD vá no diretório onde o binário do astro está (no meu caso a pasta Download) e copie para o diretório do comando a seguir.
 ```
-cd Download
+cd Downloads
 copy astro_1.10.0_windows_amd64.exe %USERPROFILE%\AppData\Local\Microsoft\WindowsApps\astro.exe 
 ```
 Com essa copia realizada o comando pode ser executado de qualquer diretório do prompt.
