@@ -28,5 +28,12 @@ Visando com que os clientes testem as soluções cloud e aprendam a usá-las, el
 ### Incentivos de novos usuários Azure
 No nosso projeto vamos usar o provider da Microsoft a Azure, as isenções que eles oferecem para novos usuários são:
 ![Azure](https://raw.githubusercontent.com/AnselmoBorges/projetorescue/main/imagens/6D92FD11-6A1A-4C71-B42E-A754F6637B44.jpeg)
-)
+
+Como dito na imagem acima você tem um crédito de $200 para gastar em 30 dias, e tem os chamados serviços populares os quais você pode usar gratuitamente pra sempre. O mas é bom ficar ligeiro com o tipo de serviço gratuito, pois eles tem um site específico que garantem a gratuidade, Ou seja, para que eles sejam gratuitos eles devem estar no tamanho especificado em contrato.
+
+Segue abaixo alguns dos serviços considerados gratuitos e consulte a mesma página para saber qual o tamanho que mantém esse serviços gratuitos. Qualquer coisa fora disso será cobrado do seu cartão de crédito no final do mês, fique bem atento! Segue abaixo alguns dos serviços considerados gratuitos e consulte a mesma página para saber qual o tamanho que mantém esse serviços gratuitos. Qualquer coisa fora disso será cobrado do seu cartão de crédito no final do mês, fique bem atento!
+
+![Servicos gratuitos]()
+
+[Para ver a lista completa dos serviços gratuitos clique aqui](https://azure.microsoft.com/pt-br/free/#:~:text=depois%20do%20seu%20credito%2C%20continue%20obtendo%20servicos%20gratuitos)
 
