@@ -27,5 +27,5 @@ Visando com que os clientes testem as soluções cloud e aprendam a usá-las, el
 
 ### Incentivos de novos usuários Azure
 No nosso projeto vamos usar o provider da Microsoft a Azure, as isenções que eles oferecem para novos usuários são:
-
+![imagens/6D92FD11-6A1A-4C71-B42E-A754F6637B44.jpeg]
 
