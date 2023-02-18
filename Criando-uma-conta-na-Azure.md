@@ -5,7 +5,7 @@
 * [Promoções das clouds para novos usuários](https://github.com/AnselmoBorges/projetorescue/wiki/Criando-uma-conta-na-Azure#promo%C3%A7%C3%B5es-das-cloud-para-novos-usu%C3%A1rios)
 * [Incentivos para novos usuários Azure](https://github.com/AnselmoBorges/projetorescue/wiki/Criando-uma-conta-na-Azure#promo%C3%A7%C3%B5es-das-cloud-para-novos-usu%C3%A1rios)
 * [Fazendo o cadastro](https://github.com/AnselmoBorges/projetorescue/wiki/Criando-uma-conta-na-Azure#fazendo-o-cadastro)
-* [Conta Azure para estudantes]()
+* [Conta Azure para estudantes](https://github.com/AnselmoBorges/projetorescue/wiki/Criando-uma-conta-na-Azure#conta-azure-para-estudantes)
 
 Nesse passo vamos configurar uma conta na Cloud Azure, mas antes vou explicar o que é um serviço de Cloud e quais as vantagens que esse tipo de serviço traz para o mundo atual de tecnologia.
 
