@@ -33,7 +33,7 @@ Como dito na imagem acima você tem um crédito de $200 para gastar em 30 dias, 
 
 Segue abaixo alguns dos serviços considerados gratuitos e consulte a mesma página para saber qual o tamanho que mantém esse serviços gratuitos. Qualquer coisa fora disso será cobrado do seu cartão de crédito no final do mês, fique bem atento! Segue abaixo alguns dos serviços considerados gratuitos e consulte a mesma página para saber qual o tamanho que mantém esse serviços gratuitos. Qualquer coisa fora disso será cobrado do seu cartão de crédito no final do mês, fique bem atento!
 
-![Servicos gratuitos]()
+![Serviços gratuitos](https://raw.githubusercontent.com/AnselmoBorges/projetorescue/main/imagens/0A09A5B5-F669-4E2A-94B9-73EB3707CDDD.jpeg)
 
 [Para ver a lista completa dos serviços gratuitos clique aqui](https://azure.microsoft.com/pt-br/free/#:~:text=depois%20do%20seu%20credito%2C%20continue%20obtendo%20servicos%20gratuitos)
 
