@@ -1,0 +1,31 @@
+Nesse passo vamos configurar uma conta na Cloud Azure, mas antes vou explicar o que é um serviço de Cloud e quais as vantagens que esse tipo de serviço traz para o mundo atual de tecnologia.
+
+## Como funcionava antes da Cloud?
+Imagina que você está nos anos 2000, tem uma empresa e precisa hospedar seu site, ter um file server pra compartilhar os seus arquivos com os funcionários da empresa e precisa de um banco de dados SQl Server por exemplo. Você teria nesse exemplo de comprar 3 servidores, 3 licenças de Windows server uma licença de SQL Server, contratar um datacenter pra colocar eles e toda a infra, como rede, ar condicionado, energia elétrica, internet.
+Depois teria a configuração do sistema Operacional (Windows Server), configuração dos serviços, site e banco de dados. Esse tempo desde o dia 1 levaria uns 3 meses até que o processo inteiro fosse concluído.
+
+## Como funcionaria hoje?
+Se eu te falar que você provisionaria todo esse ambiente em um dia e com alguns cliques, pagando pelo que usar, com eles sendo responsáveis pelo datacenter e se não precisasse mais, poderia cancelar? É isso que a cloud oferece é muito mais (nem vou me estender senão vira textão).
+
+## Principais providers
+Providers, são as empresas que oferecem esse serviço de fornecer a sua infra necessária mediante pagamento por uso. As principais do mercado mundial são.
+* AWS da Amazon
+* Azure da Microsoft
+* GCP da Google
+Existem algumas outras como Alibaba, Oracle Cloud, mas o grande volume mundial está concentrado nas 3 que falei.
+
+## Como contrato um provider cloud?
+Vamos nesse projeto usar a Cloud Azure, mas é praticamente um padrão pra qualquer uma delas, precisaremos de:
+* E-mail e dados do contratante (Nome, endereço, telefone, etc)
+* CPF do contratante ou CNPJ no caso de empresas
+* Cartão de crédito (não pode mais pré pago!)
+
+## Promoções das cloud para novos usuários
+Visando com que os clientes testem as soluções cloud e aprendam a usá-las, eles dão um série de incentivos e usos gratuitos por um período. 
+
+> Mas fique esperto pois a gratuidade é pra apenas algumas ferramentas, da Azure vou passar certinho quais são.
+
+### Incentivos de novos usuários Azure
+No nosso projeto vamos usar o provider da Microsoft a Azure, as isenções que eles oferecem para novos usuários são:
+
+
