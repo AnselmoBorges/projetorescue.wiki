@@ -37,3 +37,11 @@ Segue abaixo alguns dos serviços considerados gratuitos e consulte a mesma pág
 
 [Para ver a lista completa dos serviços gratuitos clique aqui](https://azure.microsoft.com/pt-br/free/#:~:text=depois%20do%20seu%20credito%2C%20continue%20obtendo%20servicos%20gratuitos)
 
+## Fazendo o cadastro
+Tendo todas as informações citadas, agora vamos efetivamente criar a conta na Azure para posteriormente criar nossos serviços. Segue o link para a conta gratuita abaixo.
+
+[Clique aqui para criar a conta gratuita](https://signup.azure.com/signup?offer=ms-azr-0044p&appId=102&ref=azureplat-generic&redirectURL=https%3A%2F%2Fazure.microsoft.com%2Fpt-br%2Fget-started%2Fwelcome-to-azure%2F&l=pt-br&correlationId=288bf8b71ea14ad0b4e57560796545ea)
+
+> **OBS:** Caso você já tenha criado alguma vez uma conta gratuita na azure e já tinha utilizado o tempo gratuito e no seu CPF, não é possível utilizar novamente. Existe a possibilidade de você criar uma conta em outro CPF que não tenha obtido a gratuidade, caso não tenha como fazer isso, recomendo que passe para o próximo tópico.
+
+
