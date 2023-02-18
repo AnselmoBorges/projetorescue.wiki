@@ -2,7 +2,7 @@
 * [Como funciona hoje?](https://github.com/AnselmoBorges/projetorescue/wiki/Criando-uma-conta-na-Azure#como-funciona-hoje)
 * [Principais providers](https://github.com/AnselmoBorges/projetorescue/wiki/Criando-uma-conta-na-Azure#principais-providers)
 * [Como contrato um provider Cloud?](https://github.com/AnselmoBorges/projetorescue/wiki/Criando-uma-conta-na-Azure#como-contrato-um-provider-cloud)
-* [Promoções das clouds para novos usuários]()
+* [Promoções das clouds para novos usuários](https://github.com/AnselmoBorges/projetorescue/wiki/Criando-uma-conta-na-Azure#promo%C3%A7%C3%B5es-das-cloud-para-novos-usu%C3%A1rios)
 * [Incentivos para novos usuários Azure]()
 * [Fazendo o cadastro]()
 * [Conta Azure para estudantes]()
