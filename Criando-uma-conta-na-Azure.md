@@ -12,6 +12,9 @@ Providers, são as empresas que oferecem esse serviço de fornecer a sua infra n
 * AWS da Amazon
 * Azure da Microsoft
 * GCP da Google
+
+![Cloud providers](https://www.google.com/url?sa=i&url=https%3A%2F%2Fblogs.vmware.com%2Fcloudhealth%2Fhow-are-you-comparing-the-big-three-cloud-providers%2F&psig=AOvVaw3oEezRFJkYV4iCcwLR3-M-&ust=1676838098079000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCPjD1uvyn_0CFQAAAAAdAAAAABAE)
+
 Existem algumas outras como Alibaba, Oracle Cloud, mas o grande volume mundial está concentrado nas 3 que falei.
 
 ## Como contrato um provider cloud?
