@@ -1,4 +1,4 @@
-* [Como funcionava antes da Cloud?]()
+* [Como funcionava antes da Cloud?](https://github.com/AnselmoBorges/projetorescue/wiki/Criando-uma-conta-na-Azure#como-funcionava-antes-da-cloud)
 * [Como funciona hoje?]()
 * [Principais providers]()
 * [Como contrato um provider Cloud?]()
