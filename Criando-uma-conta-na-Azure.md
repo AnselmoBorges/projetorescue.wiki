@@ -1,10 +1,19 @@
+* [Como funcionava antes da Cloud?]()
+* [Como funciona hoje?]()
+* [Principais providers]()
+* [Como contrato um provider Cloud?]()
+* [Promoções das clouds para novos usuários]()
+* [Incentivos para novos usuários Azure]()
+* [Fazendo o cadastro]()
+* [Conta Azure para estudantes]()
+
 Nesse passo vamos configurar uma conta na Cloud Azure, mas antes vou explicar o que é um serviço de Cloud e quais as vantagens que esse tipo de serviço traz para o mundo atual de tecnologia.
 
 ## Como funcionava antes da Cloud?
 Imagina que você está nos anos 2000, tem uma empresa e precisa hospedar seu site, ter um file server pra compartilhar os seus arquivos com os funcionários da empresa e precisa de um banco de dados SQL Server por exemplo. Você teria nesse exemplo de comprar 3 servidores, 3 licenças de Windows server uma licença de SQL Server, contratar um datacenter pra colocar eles e toda a infra, como rede, ar condicionado, energia elétrica, internet.
 Depois teria a configuração do sistema Operacional (Windows Server), configuração dos serviços, site e banco de dados. Esse tempo desde o dia 1 levaria uns 3 meses até que o processo inteiro fosse concluído.
 
-## Como funcionaria hoje?
+## Como funciona hoje?
 Se eu te falar que você provisionaria todo esse ambiente em um dia e com alguns cliques, pagando pelo que usar, com eles sendo responsáveis pelo datacenter e se não precisasse mais, poderia cancelar? É isso que a cloud oferece é muito mais (nem vou me estender senão vira textão).
 
 ## Principais providers
