@@ -32,9 +32,9 @@ Visando com que os clientes testem as soluções cloud e aprendam a usá-las, el
 No nosso projeto vamos usar o provider da Microsoft a Azure, as isenções que eles oferecem para novos usuários são:
 ![Azure](https://raw.githubusercontent.com/AnselmoBorges/projetorescue/main/imagens/6D92FD11-6A1A-4C71-B42E-A754F6637B44.jpeg)
 
-Como dito na imagem acima você tem um crédito de $200 para gastar em 30 dias, e tem os chamados serviços populares os quais você pode usar gratuitamente pra sempre. O mas é bom ficar ligeiro com o tipo de serviço gratuito, pois eles tem um site específico que garantem a gratuidade, Ou seja, para que eles sejam gratuitos eles devem estar no tamanho especificado em contrato.
+Como dito na imagem acima você tem um crédito de $200 para gastar em 30 dias, e tem os chamados serviços populares os quais você pode usar gratuitamente pra sempre. O mas é bom ficar ligeiro com o tipo de serviço gratuito, pois eles tem um tamanho específico que garantem a gratuidade, ou seja, para que eles sejam gratuitos eles devem estar no tamanho especificado em contrato.
 
-Segue abaixo alguns dos serviços considerados gratuitos e consulte a mesma página para saber qual o tamanho que mantém esse serviços gratuitos. Qualquer coisa fora disso será cobrado do seu cartão de crédito no final do mês, fique bem atento! Segue abaixo alguns dos serviços considerados gratuitos e consulte a mesma página para saber qual o tamanho que mantém esse serviços gratuitos. Qualquer coisa fora disso será cobrado do seu cartão de crédito no final do mês, fique bem atento!
+Segue abaixo alguns dos serviços considerados gratuitos e consulte a mesma página para saber qual o tamanho que mantém esse serviços gratuitos. Qualquer coisa fora disso será cobrado do seu cartão de crédito no final do mês, fique bem atento!
 
 ![Serviços gratuitos](https://raw.githubusercontent.com/AnselmoBorges/projetorescue/main/imagens/0A09A5B5-F669-4E2A-94B9-73EB3707CDDD.jpeg)
 
