@@ -45,6 +45,11 @@ Tendo todas as informações citadas, agora vamos efetivamente criar a conta na 
 
 [Clique aqui para criar a conta gratuita](https://signup.azure.com/signup?offer=ms-azr-0044p&appId=102&ref=azureplat-generic&redirectURL=https%3A%2F%2Fazure.microsoft.com%2Fpt-br%2Fget-started%2Fwelcome-to-azure%2F&l=pt-br&correlationId=288bf8b71ea14ad0b4e57560796545ea)
 
+## Conta Azure para estudantes
+Existe um tipo de contanto de estudante com algumas vantagens, como $100 dólares de crédito por um mês e não é necessário cartão de crédito, mas você tem que criar a conta com o e-mail da universidade e essa universidade deve ter algum programa de parceira com a Microsoft, caso você se enquadre nesse perfil segue um link abaixo com maiores informações.
+
+* [Azure para estudantes](https://azure.microsoft.com/pt-br/free/students/)
+
 > **OBS:** Caso você já tenha criado alguma vez uma conta gratuita na azure e já tinha utilizado o tempo gratuito e no seu CPF, não é possível utilizar novamente. Existe a possibilidade de você criar uma conta em outro CPF que não tenha obtido a gratuidade, caso não tenha como fazer isso, recomendo que passe para o próximo tópico. Lembrando que a cloud é igual a tudo vc contrata, não pagou, passou 30 dias, protesto e nome sujo! É possível aprender e usar cloud não pagando ou pagando muito pouco, mas seja esperto(a) e se organize!
 
 
