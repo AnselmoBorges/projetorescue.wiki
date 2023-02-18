@@ -138,26 +138,3 @@ Tem que aparecer uma tela assim:
 
 
 ** OBS: O Airflow é composto por 4 containers (WebServer, Scheduler, um que não lembro agora e um Postgres), ele é pesadinho, no meu caso usou 5Gb dos meus 8 do notebook, pode ser que seu PC fique lento assim que subir tudo**
-
-## Criando uma conta na Azure
-O conteúdo desse projeto vai ser feito com ferramentas da Azure, você pode fazer na sua Cloud porém ele funcionar é por sua conta e risco, esse tutorial garante o funcionamento em Azure (eu aviso isso pois sou esse tipo de teimoso que fala "ah mas eu tenho AWS vou fazer no meu!" rs. Caso você não tenha uma conta na Azure crie uma, mas você vai precisar de um cartão de crédito (FIQUE TRANQUILO POIS NÃO VAI COBRAR NADA, PELO MENOS NÃO SE VOCÊ SEGUIR OS PASSOS DESSE TUTORIAL!). 
-
-"Mas Anselmo, não tenho cartão de crédito!". Já passei por isso e usava um cartão pré pago, tinha um do PagSeguro que eu usava mas tem outros que você pode comprar até naqueles totems do supermercado. Pra quem nunca fez uma conta eles te dão um trial em várias ferramentas e 200 dolares nos primeiros 30 dias pra testar as ferramentas deles, é mais que suficiente pra gente fazer nossos testes aqui e ainda sobra.
-
-Pra criar sua conta trial acesse esse link aqui e clique em `início gratuito`, ai basta fazer o cadastro com seus dados.
-https://azure.microsoft.com/pt-br/free/
-
-## Criando o Storage Account:
-Na Azure quando vamos criar qualquer recurso lá sempre é necessário criar um `Resource Group` é uma maneira lógica de agrupar todos os serviços que uso de acordo com o projeto ou finalidade, fica fácil até pra cobrar de uma determinada área de sua empresa por exemplo. Na Azure é um pouco diferente de outras clouds o conceito de armazenamento, tenho até um post no Medium falando disso, caso tenha interesse segue o [Link aqui](https://medium.com/rescuepoint/azure-4-awsers-armazenamento-66d10f2b80eb) de uma comparação com AWS caso você já conheça.
-
-No nosso caso vamos criar:
-* Um storage Account dentro do resource group `projetorescue` com as seguintes configurações
-   * nome `storagerescue`
-   * ativar sistema de hierarquia que possibilita o uso de ADLS Gen2 (no artigo do Medium explica eu acho)
-   * ativar o acesso público, como não vamos ter nada de importante lá tá de boa.
-   * ativar a redundância somente Local, é o mais barato e o tiering pode ser Hot, como nosso volume é baixo nem pega nada.
-   * vamos criar um container de dados de nome `dados`.
-
-Todos os dados de entrada na Azure são gratuito, se eu mandar 1 Terabyte de dados pra lá o custo é zero, a tarifação é feita em cima da consulta desse dado, quando formos mais a diante explico novamente.
-
-Segue um videozinho explicando esse procedimento (se não tiver aqui ainda me cobre!)
