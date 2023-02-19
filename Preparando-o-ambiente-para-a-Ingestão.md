@@ -138,5 +138,12 @@ Se deu tudo certo tente acessar por esse endereço na sua maquina: http://localh
 Tem que aparecer uma tela assim:
 ![Login Airflow](https://github.com/AnselmoBorges/projetorescue/blob/main/imagens/login_airflow.png)
 
-
 ** OBS: O Airflow é composto por 4 containers (WebServer, Scheduler, um que não lembro agora e um Postgres), ele é pesadinho, no meu caso usou 5Gb dos meus 8 do notebook, pode ser que seu PC fique lento assim que subir tudo**
+
+### Quer aprender o básico de Airflow?
+Tenho uma série de 3 posts pra você sair do zero em Airflow, mas recomendo ir já sabendo o básico de Python (material que passei anteriormente). Se já está pronto, segue o primeiro de 3 posts.
+
+[![Airflow Fundamentals](
+![](https://miro.medium.com/v2/resize:fit:4800/format:webp/1*SxUqPP4q-mbgeJs1_4apXg.jpeg)
+)](https://medium.com/rescuepoint/certificação-airflow-fundamentals-parte-1-2-f7c6fd09e1b0)
+
