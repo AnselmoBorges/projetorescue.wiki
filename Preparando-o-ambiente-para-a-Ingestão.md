@@ -141,7 +141,7 @@ Tem que aparecer uma tela assim:
 ** OBS: O Airflow é composto por 4 containers (WebServer, Scheduler, um que não lembro agora e um Postgres), ele é pesadinho, no meu caso usou 5Gb dos meus 8 do notebook, pode ser que seu PC fique lento assim que subir tudo**
 
 ### Quer aprender o básico de Airflow?
-Tenho uma série de 3 posts pra você sair do zero em Airflow, mas recomendo ir já sabendo o básico de Python (material que passei anteriormente). Se já está pronto, segue o primeiro de 3 posts.
+Tenho uma série de 3 posts pra você sair do zero em Airflow, mas recomendo ir já sabendo o básico de Python (material que passei anteriormente). Se já está pronto, segue o primeiro de 3 posts, só clicar na imagem abaixo.
 
 [![O que é o Docker?](https://miro.medium.com/v2/resize:fit:4800/format:webp/1*SxUqPP4q-mbgeJs1_4apXg.jpeg)](https://medium.com/rescuepoint/certifica%C3%A7%C3%A3o-airflow-fundamentals-parte-1-2-f7c6fd09e1b0)
 
