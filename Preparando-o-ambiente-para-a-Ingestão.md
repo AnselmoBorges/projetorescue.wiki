@@ -1,3 +1,5 @@
+[![Projeto Rescue - Configurando ambiente local](https://img.youtube.com/vi/CyEjtYRPEkU/0.jpg)](https://www.youtube.com/watch?v=CyEjtYRPEkU)
+
 # IMPORTANTE
 Fiz todo o material no meu MAC mas pra simular esse passo a passo fiz num note Windows 10 que tenho aqui, ele é um I3 com 8GB de RAM e 500GB de disco, não é um note de ponta, portanto o final dessa instalação sugerida ficou bem pesado, dá pra usar mas tá bem lento, recomendo o uso de um computador um pouco melhor.
 
