@@ -1,3 +1,9 @@
+## Desenho de arquitetura
+Segue abaixo um desenho que explica as integrações de dados e ferramentas que sugerimos nesse projeto
+
+![Desenho de arquitetura](https://raw.githubusercontent.com/AnselmoBorges/projetorescue/main/imagens/45FB9C8A-7C8B-4F78-9316-7BF18B7D5EF2.jpeg)
+
+## Explicando o projeto
 Vamos pegar dados que estão disponíveis no site do Ministério da Cultura (salicNet), são os dados de incentivadores (Pessoa Juridica nesse caso) que contribuiram em algum projeto cultural de 1992 até o ano atual (2023), esses dados estão disponiveis no site (http://sistemas.cultura.gov.br/salicnet/Salicnet/Salicnet.php#) e estão divididos por ano, o primeiro desafio é centralizar esses dados que tem na sua origem a extensão `.xsl`o que não é viável pra gente, precisamos converte-los para `.csv`, centralizar todos os anos em um único arquivo e faço algumas melhorias nele como:
 * mudança do header (cabeçalho) colocando strings mais fáceis de busca sem espaço como vem nos arquivos origem
 * os campos string com nome da empresa e nome do projeto cultural, alguns foram inseridos em maiúsculo outros minúsculo, fiz uma padronização por todos maiúsculos.
