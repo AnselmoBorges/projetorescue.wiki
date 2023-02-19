@@ -71,8 +71,8 @@ python -m pip install --upgrade pip
 pip install pandas xlrd
 ```
 ### Mas Anselmo, não sei python!
-Pensei nisso também, vai lá, faz esse cursinho e quando terminar volta, pois ai você vai entender melhor a parte do Airflow que é toda Python, vai sem pressa, aprenda e volte, esse material não vai sumir daqui. Segue abaixo link do cursinho gratuíto.
-* Curso de Python para Iniciantes - https://learn.microsoft.com/pt-br/training/paths/beginner-python/
+Pensei nisso também, vai lá, faz esse cursinho e quando terminar volta, pois ai você vai entender melhor a parte do Airflow que é toda Python, vai sem pressa, aprenda e volte, esse material não vai sumir daqui. Clique na imagem abaixo e faça o cursinho gratuíto.
+[![Curso de Python para Iniciantes](https://learn.microsoft.com/pt-br/training/achievements/beginner-python.svg)](https://learn.microsoft.com/pt-br/training/paths/beginner-python/)
 
 ## Instalando o Editor de Texto
 Nesse projeto vamos usar o `Visual Studio Code`, se você não conhece só baixa ele e instala, vou deixar o link de download ai fácil, caso já conheça e seja desses, "ai prefiro, o outro", para o bom andamento desse tutorial recomendo que você use esse, pois algumas funcionalidades desse projeto dependem diretamente dele.
