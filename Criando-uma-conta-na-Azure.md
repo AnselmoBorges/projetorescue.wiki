@@ -1,3 +1,6 @@
+https://youtu.be/qcSIhH5DErk
+
+
 * [Como funcionava antes da Cloud?](https://github.com/AnselmoBorges/projetorescue/wiki/Criando-uma-conta-na-Azure#como-funcionava-antes-da-cloud)
 * [Como funciona hoje?](https://github.com/AnselmoBorges/projetorescue/wiki/Criando-uma-conta-na-Azure#como-funciona-hoje)
 * [Principais providers](https://github.com/AnselmoBorges/projetorescue/wiki/Criando-uma-conta-na-Azure#principais-providers)
