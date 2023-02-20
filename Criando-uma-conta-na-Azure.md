@@ -1,5 +1,4 @@
-https://youtu.be/qcSIhH5DErk
-
+[![Projeto Rescue - Criando uma conta na Azure](https://img.youtube.com/vi/qcSIhH5DErk/0.jpg)](https://www.youtube.com/watch?v=qcSIhH5DErk)
 
 * [Como funcionava antes da Cloud?](https://github.com/AnselmoBorges/projetorescue/wiki/Criando-uma-conta-na-Azure#como-funcionava-antes-da-cloud)
 * [Como funciona hoje?](https://github.com/AnselmoBorges/projetorescue/wiki/Criando-uma-conta-na-Azure#como-funciona-hoje)
