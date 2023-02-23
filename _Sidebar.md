@@ -3,4 +3,4 @@
 * [O que vai ser necessário?](https://github.com/AnselmoBorges/projetorescue/wiki/O-que-vai-ser-necess%C3%A1rio%3F)
 * [Preparar ambiente da Ingestão](https://github.com/AnselmoBorges/projetorescue/wiki/Preparando-o-ambiente-para-a-Ingest%C3%A3o)
 * [Criando uma conta na Azure](https://github.com/AnselmoBorges/projetorescue/wiki/Criando-uma-conta-na-Azure)
-* [Criando Storage Account Azure](https://github.com/AnselmoBorges/projetorescue/wiki/Criando-recursos-Azure)
+* [Criando Storage Account Azure](https://github.com/AnselmoBorges/projetorescue/wiki/Criando-Storage-account-Azure)
