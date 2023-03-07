@@ -1,3 +1,5 @@
+[![Projeto Rescue - Configurando um storage account](https://img.youtube.com/vi/Zcsdh-g_gLE/0.jpg)](https://youtu.be/Zcsdh-g_gLE)
+
 ## O que é um Storage Account?
 Trata-se de um local de armazenamento de dados na Azure, um dia você já deve ter mexido e uma ferramenta chamada Dropbox, essa ferramenta se baseava no fato de pegarmos um arquivo que estava armazenado em nossa máquina e enviar para a nuvem, ou seja, um local de armazenamento on-line. E a partir deste momento você tinha tanto seu arquivo localmente na sua máquina, como também tinha uma cópia desse arquivo armazenada na nuvem. 
 
