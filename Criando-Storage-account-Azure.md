@@ -1,3 +1,4 @@
+## Vídeo do conteúdo
 [![Projeto Rescue - Configurando um storage account](https://img.youtube.com/vi/Zcsdh-g_gLE/0.jpg)](https://youtu.be/Zcsdh-g_gLE)
 
 ## O que é um Storage Account?
