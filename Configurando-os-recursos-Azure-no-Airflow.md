@@ -27,3 +27,21 @@ Para criar um App Registration com nome `srv_airflow` no Azure, siga os seguinte
 12. Na seção "Overview", anote o valor do "Directory (tenant) ID". Você precisará disso para configurar o Airflow.
 
 Pronto! Agora você criou um App Registration com nome `srv_airflow` no Azure e configurou as permissões e segredos necessários. Lembre-se de manter o valor do "Application (client) ID", do segredo e do "Directory (tenant) ID" seguros e não compartilhá-los com outras pessoas.
+
+## Criando um token de acesso no Databricks com o user de serviço criado:
+Para criar um usuário de serviço e token no Azure Databricks para ter acesso a esse Databricks via Airflow, siga os seguintes passos:
+
+1. Faça login no portal do Azure em https://portal.azure.com.
+2. Navegue até o seu workspace do Databricks e selecione-o.
+3. Clique na guia "Users" na barra de navegação do lado esquerdo.
+4. Clique em "Add" e selecione "User" no menu suspenso.
+5. Digite o nome do usuário de serviço e o endereço de e-mail associado.
+6. Selecione as funções adequadas para o usuário de serviço, como "Admin" ou "Contributor".
+7. Clique em "Create User" para criar o usuário de serviço.
+8. Clique no nome do usuário de serviço recém-criado e, em seguida, na guia "Access Tokens".
+9. Clique em "Generate New Token" e dê um nome ao token.
+10. Anote o valor do token gerado.
+
+Agora, você pode usar o usuário de serviço e o token para autenticar o Airflow com o Azure Databricks. 
+
+
