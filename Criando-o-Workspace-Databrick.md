@@ -6,7 +6,8 @@ Nessa etapa vamos criar:
 * Setar o privilégio de Storage Blob Contributor para o Access Connector
 * Criar um External Storage para uso no Databricks
 
-## Vídeo do conteúdo 
+## Vídeo do conteúdo
+[![Projeto Rescue - Configurando um storage account](https://img.youtube.com/vi/QmBCxHqr4Jo/0.jpg)](https://youtu.be/QmBCxHqr4Jo)
 
 ## O que é o Databricks?
 Mas antes, o que seria o Databricks eim? O Databricks desenvolve uma plataforma baseada na web para trabalhar com o Spark, que fornece [gerenciamento automatizado de cluster](https://pt.m.wikipedia.org/wiki/Gestor_de_cluster) e notebooks no estilo [IPython](https://pt.m.wikipedia.org/wiki/IPython)
