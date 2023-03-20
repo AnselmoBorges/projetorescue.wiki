@@ -6,6 +6,7 @@ Pra que isso ocorra precisamos das seguintes informações do lado da Azure:
 * Criar um Token do seu usuário no Databricks
 * Criar um Cluster SQL Warehouse no Databricks
 * Cadastrar o Databricks no Airflow
+* Criar Connection fs_default
 
 ## Criando um SAS Token no Storage Account:
 Para criar um SAS Token para um Storage Account Azure de nome `projetorescue`, siga os seguintes passos:
@@ -70,5 +71,15 @@ Agora que temos todas as informações para cadastrar o Databricks no Airflow va
 4. Salve a conexão.
 
 ![Conexão SQL Warehouse](https://github.com/AnselmoBorges/projetorescue/blob/main/imagens/airflow_databricks.png)
+
+## Criando a connection fs_default
+Como vamos manipular alguns arquivos "localmente", precisamos setar essa config para que o Airflow possa ler e escrever arquivos nesse determinado diretório. Os CSVs que vamos usar, os scripts, se encontram nesse cara então precisamos dele.
+1. Para logar no Airflow acesse o endereço: `http://localhost:8080/connection/add`, logue com o usuário e senha padrão (admin/admin) e esse link já te leva direto para a criação de uma nova conexão, caso vá pra home, no menu roxo lá de cima clique em `Admin` e depois `Connections`.
+2. Agora vamos criar a conexão com os itens:
+* **Connection Id:** Como já esta configurado no script python, se atente a usar esse mesmo nome, o nome da conexão vai ser `fs_default`.
+* **Connection Type:** Escolha `file (path)`
+* **Description:** Coloque `Caminho onde estão os dados e DAGs`
+* **Extra:** Essa é a ultima opção, o restante podemos deixar em branco mesmo, coloque `{"path": "/usr/local/airflow/dags/"}`
+3. Salve a conexão.
 
 Com isso terminamos as configurações necessárias e no próximo capitulo vamos explicar o que nosso Airflow vai fazer, passo a passo.
