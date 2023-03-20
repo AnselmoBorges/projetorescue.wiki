@@ -1,32 +1,40 @@
 Nesse tópico vamos configurar as ferramentas necessárias para que possamos tanto gravar o nosso CSV no Storage Account para acesso se necessário e cadastrarmos a Plataforma de dados que vai ser a base de consulta e analise dos nossos dados, no caso o Azure Databricks.
 
 Pra que isso ocorra precisamos das seguintes informações do lado da Azure:
-* Um usuário de serviço para o Airflow no Azure AD
-* Dar acesso ao usuário de serviço no Storage Account, mais especificamente ao container dados.
-* Cadastrar esse usuário de serviço no Unity Catalog
+* Criar um SAS Token no Storage Account
+* Cadastrar conexao com o blob storage no Airflow
 * Criar um Token de acesso desse usuário no Databricks
 * Cadastrar o Storage Account no Airflow
 * Cadastrar o Databricks no Airflow
 
-## Criando usuário de serviço:
-Vamos criar esse usuário de serviço usando a opção App Registration no Portal Azure, para criar siga os passos abaixo:
+## Criando um SAS Token no Storage Account:
+Para criar um SAS Token para um Storage Account Azure de nome `projetorescue`, siga os seguintes passos:
 
-Para criar um App Registration com nome `srv_airflow` no Azure, siga os seguintes passos:
+1. Acesse o portal do Azure em https://portal.azure.com.
+2. Selecione o seu Storage Account `projetorescue`.
+3. Na barra de navegação à esquerda, clique em "Shared access signature".
+4. Defina as opções de tempo e permissões para o SAS Token. Por exemplo:
+   - Defina a duração do token no campo "Start time" e "Expiration time", deixe um tempo de uma semana por exemplo.
+   - Selecione as permissões necessárias somente em "Allowed resource types", coloque service, container e object, de resto tá tudo certo por padrao pro que vamos usar. Essas permissoes nos darao acesso no nivel de blob, container e acesso aos objetos do container.
+5. Clique em "Generate SAS and connection string".
 
-1. Acesse o portal do Azure em https://portal.azure.com/.
-2. Na barra de pesquisa, digite "App registrations" e selecione a opção "App registrations" nos resultados da pesquisa.
-3. Clique em "New registration" na parte superior da página.
-4. Na página "Register an application", digite "srv_airflow" no campo "Name".
-5. Escolha o tipo de conta adequado. Por exemplo, se estiver criando um registro de aplicativo para uso interno, escolha "Single tenant".
-6. Especifique a URI de redirecionamento, se necessário. Isso é usado para autenticação baseada em navegador e é opcional. Você pode deixar em branco para este exemplo.
-7. Clique em "Register" para criar o registro do aplicativo.
-8. Na página do registro do aplicativo, anote o valor do "Application (client) ID". Você precisará disso para configurar o Airflow.
-9. Na seção "Certificates & secrets", crie um novo segredo clicando em "New client secret". Anote o valor do segredo criado.
-10. Na seção "API permissions", clique em "Add a permission" e escolha a API apropriada para sua necessidade.
-11. Selecione as permissões necessárias e clique em "Add permissions".
-12. Na seção "Overview", anote o valor do "Directory (tenant) ID". Você precisará disso para configurar o Airflow.
+Nós vamos usar os 2 parametros da imagem abaixo, copie em algum bloco de notas pois vamos usar no Airflow:
+![SAS Token](https://github.com/AnselmoBorges/projetorescue/blob/main/imagens/sas_token.png)
 
-Pronto! Agora você criou um App Registration com nome `srv_airflow` no Azure e configurou as permissões e segredos necessários. Lembre-se de manter o valor do "Application (client) ID", do segredo e do "Directory (tenant) ID" seguros e não compartilhá-los com outras pessoas.
+## Configurando Blob Storage no Airflow:
+No nosso caso vamos configurar apenas usando esse SAS Token gerado, o ideal mesmo seria criar um user de servico, mas para fins didáticos vamos nesse metódo mais simples. Seguem os dados abaixo que vamos precisar:
+1. Para logar no Airflow acesse o endereço: `http://localhost:8080/connection/add`, logue com o usuário e senha padrão (admin/admin) e esse link já te leva direto para a criação de uma nova conexão, caso vá pra home, no menu roxo lá de cima clique em `Admin` e depois `Connections`.
+2. Agora vamos criar a conexão com os itens:
+* **Connection Id:** Como já esta configurado no script python, se atente a usar esse mesmo nome, o nome da conexão vai ser `dados_rescue`.
+* **Connection Type:** Escolha `Azure Blob Storage`
+* **Description:** Coloque `Area do Storage Account para armazenamento de dados`
+* **Account Name (Active Directory Auth):** Coloque o endereço https do Blob Storage `https://projetorescue.blob.core.windows.net/`
+* **Blob Storage Connection String (optional):** Coloque o connection string que copiamos na geração da chave SAS.
+* **SAS Token (optional):** O SAS token mesmo.
+3. Clique em Test e veja se rolou uma mensagem verdinha lá em cima, lembrando que os outros parâmetros pode deixar em branco mesmo.
+4. Salve a conexão.
+
+
 
 ## Criando um token de acesso no Databricks com o user de serviço criado:
 Para criar um usuário de serviço e token no Azure Databricks para ter acesso a esse Databricks via Airflow, siga os seguintes passos:
