@@ -69,6 +69,6 @@ Agora que temos todas as informações para cadastrar o Databricks no Airflow va
 3. Clique em Test e veja se rolou uma mensagem verdinha lá em cima, lembrando que os outros parâmetros pode deixar em branco mesmo.
 4. Salve a conexão.
 
-![Conexão SQL Warehouse](https://github.com/AnselmoBorges/projetorescue/blob/main/imagens/databricks.png)
+![Conexão SQL Warehouse](https://github.com/AnselmoBorges/projetorescue/blob/main/imagens/airflow_databricks.png)
 
 Com isso terminamos as configurações necessárias e no próximo capitulo vamos explicar o que nosso Airflow vai fazer, passo a passo.
