@@ -24,6 +24,8 @@ Basicamente, dos arquivos que baixamos do repositório GIT, vamos usar mesmo 1 d
 Esse vai ser o arquivo do nosso pipeline que vai pegar os dados do Ministerio da cultura e fazer o seguinte.
 
 ### Passos do pipeline
+![Rascunho tosco do pipeline](https://github.com/AnselmoBorges/projetorescue/blob/main/imagens/rascunho_pipeline.jpg)
+
 1. Cria um diretório temporário lá dentro do container Docker `/tmp/dados/DadosSalicNetCSV`, nele vão ser colocados os arquivos do passo 2.
 2. Pega os arquivos de extensão .XLS (que já baixei do site do Ministerio da cultura pra ficar mais fácil) que são do formato binário do Excel e os converte para o formato .CSV onde conseguiremos editar conforme necessário. Os mesmos são gravados na pasta criada no passo 1.
 3. Note que são vários arquivos divididos por anos que vão de 1993 a 2022, os XLSs antes de serem convertidos já vem no diretório `ingestao/airflow/dags/dados` no repositório baixado, a conversão pra CSV é para que possamos realizar a unificação de todos esses anos em um único arquivo CSV. No passo `dataframe_consolidado` eu junto todos os arquivos em um dataframe, arrumo o cabeçalho com os nomes que quero, opto por deixar todo conteúdo maiúsculo (se você ver a origem não tem um padrão), tenho uma correção pontual de uns dados cagados que fiquei com preguiça (rs), ordeno os dados por ano e por fim gero o CSV consolidado dentro de uma pasta temporária no container Docker (note que o arquivo ainda não foi pra Azure).
